@@ -1,6 +1,5 @@
 package main
 
 func main() {
-	slice()
-	slice2()
+	modify()
 }

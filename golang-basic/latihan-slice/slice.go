@@ -9,7 +9,7 @@ func slice() {
 	fmt.Println("Slice dari seluruh array:", slice1)
 
 	slice2 := arr[:3] // Membuat slice dari indeks 0 hingga 2
-	fmt.Println("Slice dari indeks 0 hingga 2:", slice2)
+	fmt.Println("Slice dari in	deks 0 hingga 2:", slice2)
 
 	slice3 := arr[2:] // Membuat slice dari indeks 2 hingga akhir
 	fmt.Println("Slice dari indeks 2 hingga akhir:", slice3)
