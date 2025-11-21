@@ -1,9 +1,10 @@
 package main
 
-// import "fmt"
+import "fmt"
 
 func main() {
-	PrintStudentMap()
+	fmt.Println(HasDuplicate([]string{"apple", "banana", "orange", "watermelon"}))
+	fmt.Println(DuplicateMap([]string{"cat", "dog", "cat", "bird", "dog", "dog"}))
 	// value, ok := getValue(map[string]int{"a":10, "b": 20}, "a")
 	// fmt.Println(value, ok)
 }
